@@ -1,0 +1,6 @@
+vosk
+pyaudio
+pygame
+numpy
+requests
+webrtcvad-wheels
